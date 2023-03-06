@@ -1,5 +1,5 @@
 # Table of contents (tentative)
-- [00 - Introduction and Prerequisites](https://paminerva.github.io/docs/LearnVulkan/00-Introduction-and-prerequisites)<br><br>
+- [00 - Introduction and Prerequisites](https://github.com/PAMinerva/LearnVulkan/wiki/00-Introduction-and-prerequisites)<br><br>
 
 - 01 - Hello World<br>
     - [A - Hello Window](https://github.com/PAMinerva/LearnVulkan/wiki/01.A-Hello-Window)
