@@ -5,8 +5,8 @@
     - [A - Hello Window](https://github.com/PAMinerva/LearnVulkan/wiki/01.A-Hello-Window)
     - [B - Hello Triangle](https://github.com/PAMinerva/LearnVulkan/wiki/01.B-Hello-Triangle)
     - C - Hello Secondary Command Buffers
-    - D - Hello Constant Buffers
-    - E - Hello Texture
+    - D - Hello Uniforms
+    - E - Hello Textures
     - F - Hello Frame Buffering
     - G - Hello Transformations
     - H - Hello Lighting<br><br>
