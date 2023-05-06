@@ -6,8 +6,8 @@
     - [B - Hello Triangle](https://github.com/PAMinerva/LearnVulkan/wiki/01.B-Hello-Triangle)
     - [C - Hello Secondary Command Buffers](https://github.com/PAMinerva/LearnVulkan/wiki/01.C-Hello-Secondary-CBs)
     - [D - Hello Uniforms](https://github.com/PAMinerva/LearnVulkan/wiki/01.D-Hello-Uniforms)
-    - [E - Hello Textures](https://github.com/PAMinerva/LearnVulkan/wiki/01.E-Hello-Frame-Buffering)
-    - F - Hello Frame Buffering
+    - [E - Hello Frame Buffering](https://github.com/PAMinerva/LearnVulkan/wiki/01.E-Hello-Frame-Buffering)
+    - F - Hello Textures
     - G - Hello Transformations
     - H - Hello Lighting<br><br>
   
