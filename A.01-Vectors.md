@@ -715,12 +715,15 @@ GLM_FUNC_QUALIFIER GLM_CONSTEXPR vec<4, T, Q>::vec(X _x, Y _y, Z _z, W _w)
     , w(static_cast<T>(_w))
 {}
 ```
+<br>
 
+C++
 ```cpp
 // vec4 built from a signed int, a float, a double and a unsigned int; no suffix defined for doubles in C++
 glm::vec4 a(-1, 2.0f, 3.0, 4u); // a = (1.0f, 2.0f, 3.0f, 4.0f)
 ```
 
+GLSL
 ```glsl
 // vec4 built from a signed int, a float, a double and a unsigned int
 vec4 a = vec4(-1, 2.0, 3.0lf, 4u); // doubles in GLSL need lf suffix (f for floats is implicit)
