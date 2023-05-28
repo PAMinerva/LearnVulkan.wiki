@@ -715,7 +715,6 @@ GLM_FUNC_QUALIFIER GLM_CONSTEXPR vec<4, T, Q>::vec(X _x, Y _y, Z _z, W _w)
     , w(static_cast<T>(_w))
 {}
 ```
-<br>
 
 C++
 ```cpp
