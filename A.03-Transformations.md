@@ -546,8 +546,7 @@ However, thanks to the associative property of matrix multiplication we can writ
 
 <br>
 
-$\mathbf{w}=(\mathbf{T}(\mathbf{R}(\mathbf{Sv})))=(\mathbf{T}(\mathbf{R}\mathbf{S})\mathbf{v}))
-=(\mathbf{TRS})\mathbf{v}$
+$\mathbf{w}=(\mathbf{T}(\mathbf{R}(\mathbf{Sv})))=(\mathbf{T}(\mathbf{R}\mathbf{S})\mathbf{v}))=(\mathbf{TRS})\mathbf{v}$
 
 <br>
 
