@@ -192,11 +192,11 @@ $S^{-1}=\left\lbrack\matrix{1/s_x&0&0\cr 0&1/s_y&0\cr 0&0&1/s_z}\right\rbrack$
 
 ***Example***:
 
-Given a minimum point $\mathbf{p}=(-2,0,-2)$ and a maximum point $\mathbf{q}=(2,0,2)$ defining a square, if you want to scale it by a factor of $2$ along the x-axis, $0.5$ along the z-axis, and leave the y-coordinate unchanged, you can use the corresponding scaling matrix:
+Given a minimum point $\mathbf{p}=(-2,-2,0)$ and a maximum point $\mathbf{q}=(2,2,0)$ defining a square, if you want to scale it by a factor of $2$ along the x-axis, $0.5$ along the y-axis, and leave the z-coordinate unchanged, you can use the corresponding scaling matrix:
 
 <br>
 
-$\mathbf{S}=\left\lbrack\matrix{2&0&0\cr 0&1&0\cr 0&0&0.5}\right\rbrack$
+$\mathbf{S}=\left\lbrack\matrix{2&0&0\cr 0&0.5&0\cr 0&0&1}\right\rbrack$
 
 <br>
 
@@ -204,9 +204,9 @@ To scale the square, we need to multiply both $\mathbf{p}$ and $\mathbf{q}$ by $
 
 <br>
 
-$\left\lbrack\matrix{-2&0&-2}\right\rbrack\left\lbrack\matrix{2&0&0\cr 0&1&0\cr 0&0&0.5}\right\rbrack=\left\lbrack\matrix{-4&0&-1}\right\rbrack$
+$\left\lbrack\matrix{2&0&0\cr 0&0.5&0\cr 0&0&1}\right\rbrack\left\lbrack\matrix{-2\cr -2\cr 0}\right\rbrack=\left\lbrack\matrix{-4\cr -1\cr 0}\right\rbrack$
 
-$\ \quad\left\lbrack\matrix{2&0&2}\right\rbrack\left\lbrack\matrix{2&0&0\cr 0&1&0\cr 0&0&0.5}\right\rbrack=\left\lbrack\matrix{4&0&1}\right\rbrack$
+$\left\lbrack\matrix{2&0&0\cr 0&0.5&0\cr 0&0&1}\right\rbrack\left\lbrack\matrix{2\cr 2\cr 0}\right\rbrack=\left\lbrack\matrix{4\cr 1\cr 0}\right\rbrack$
 
 <br>
 
