@@ -33,7 +33,7 @@
 - [A.01 - Vectors](https://github.com/PAMinerva/LearnVulkan/wiki/A.01-Vectors)
 - [A.02 - Matrices](https://github.com/PAMinerva/LearnVulkan/wiki/A.02-Matrices)
 - [A.03 - Transformations](https://github.com/PAMinerva/LearnVulkan/wiki/A.03-Transformations)
-- A.04 - Spaces
+- [A.04 - Spaces](https://github.com/PAMinerva/LearnVulkan/wiki/A.04-Spaces)
 - A.05 - Analytic Geometry
 - A.06 - Bézier curves and surfaces
 - A.07 - (Yet to be determined)
