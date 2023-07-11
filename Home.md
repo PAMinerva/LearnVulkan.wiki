@@ -12,7 +12,7 @@
     - [H - Hello Lighting](https://github.com/PAMinerva/LearnVulkan/wiki/01.H-Hello-Lighting)<br><br>
   
 - 02 - Intermediate Topics
-    - A - Blending
+    - [A - Alpha Blending](https://github.com/PAMinerva/LearnVulkan/wiki/02.A-Alpha-Blending)
     - B - Stenciling
     - C - Drawing normals
     - D - Simple rain effect
