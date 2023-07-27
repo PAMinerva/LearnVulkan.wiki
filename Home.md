@@ -13,7 +13,7 @@
   
 - 02 - Intermediate Topics
     - [A - Alpha Blending](https://github.com/PAMinerva/LearnVulkan/wiki/02.A-Alpha-Blending)
-    - B - Stenciling
+    - [B - Stenciling](https://github.com/PAMinerva/LearnVulkan/wiki/02.B-Stenciling)
     - C - Drawing normals
     - D - Simple rain effect
     - E - Simple Bézier surface
