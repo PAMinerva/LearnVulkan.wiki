@@ -14,7 +14,7 @@
 - 02 - Intermediate Topics
     - [A - Alpha Blending](https://github.com/PAMinerva/LearnVulkan/wiki/02.A-Alpha-Blending)
     - [B - Stenciling](https://github.com/PAMinerva/LearnVulkan/wiki/02.B-Stenciling)
-    - C - Drawing normals
+    - [C - Geometry Shader](https://github.com/PAMinerva/LearnVulkan/wiki/02.C-Geometry-Shader)
     - D - Simple rain effect
     - E - Simple Bézier surface
     - F - Dynamic LOD
