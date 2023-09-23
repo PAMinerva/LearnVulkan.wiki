@@ -35,7 +35,7 @@
 - [A.03 - Transformations](https://github.com/PAMinerva/LearnVulkan/wiki/A.03-Transformations)
 - [A.04 - Spaces](https://github.com/PAMinerva/LearnVulkan/wiki/A.04-Spaces)
 - [A.05 - Analytic Geometry](https://github.com/PAMinerva/LearnVulkan/wiki/A.05-Analytic-Geometry)
-- A.06 - Bézier curves and surfaces
+- [A.06 - Bézier curves and surfaces](https://github.com/PAMinerva/LearnVulkan/wiki/A.06-Bezier-Curves-and-Surfaces)
 - A.07 - (Yet to be determined)
 - A.0X - (Quaternions, Image processing, Bounding volumes, Spatial data structures, Monte Carlo integration, Physics of light, Animations, etc.)
 
