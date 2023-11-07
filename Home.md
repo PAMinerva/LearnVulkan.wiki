@@ -17,7 +17,7 @@
     - [C - Geometry Shader](https://github.com/PAMinerva/LearnVulkan/wiki/02.C-Geometry-Shader)
     - [D - Transform Feedback](https://github.com/PAMinerva/LearnVulkan/wiki/02.D-Transform-Feedback)
     - [E - Tessellation](https://github.com/PAMinerva/LearnVulkan/wiki/02.E-Tessellation)
-    - F - Compute Shader
+    - [F - Compute Shader](https://github.com/PAMinerva/LearnVulkan/wiki/02.F-Compute-Shader)
     - G - (Yet to be determined) <br><br>
 - 03 - Advanced Topics
     - (Yet to be determined)
