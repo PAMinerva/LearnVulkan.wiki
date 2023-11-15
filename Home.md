@@ -18,7 +18,7 @@
     - [D - Transform Feedback](https://github.com/PAMinerva/LearnVulkan/wiki/02.D-Transform-Feedback)
     - [E - Tessellation](https://github.com/PAMinerva/LearnVulkan/wiki/02.E-Tessellation)
     - [F - Compute Shader](https://github.com/PAMinerva/LearnVulkan/wiki/02.F-Compute-Shader)
-    - [G -Compute Particles](https://github.com/PAMinerva/LearnVulkan/wiki/02.G-Compute-Particles)
+    - [G - Compute Particles](https://github.com/PAMinerva/LearnVulkan/wiki/02.G-Compute-Particles)
     - H - (Yet to be determined) <br><br>
 - 03 - Advanced Topics
     - (Yet to be determined)
