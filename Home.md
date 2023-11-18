@@ -9,7 +9,8 @@
     - [E - Hello Frame Buffering](https://github.com/PAMinerva/LearnVulkan/wiki/01.E-Hello-Frame-Buffering)
     - [F - Hello Textures](https://github.com/PAMinerva/LearnVulkan/wiki/01.F-Hello-Textures)
     - [G - Hello Transformations](https://github.com/PAMinerva/LearnVulkan/wiki/01.G-Hello-Transformations)
-    - [H - Hello Lighting](https://github.com/PAMinerva/LearnVulkan/wiki/01.H-Hello-Lighting)<br><br>
+    - [H - Hello Lighting](https://github.com/PAMinerva/LearnVulkan/wiki/01.H-Hello-Lighting)
+    - [K - Hello Push and Spec Constants](https://github.com/PAMinerva/LearnVulkan/wiki/01.I-Hello-Push-Spec-Constants)<br><br>
   
 - 02 - Intermediate Topics
     - [A - Alpha Blending](https://github.com/PAMinerva/LearnVulkan/wiki/02.A-Alpha-Blending)
