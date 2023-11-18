@@ -10,7 +10,7 @@
     - [F - Hello Textures](https://github.com/PAMinerva/LearnVulkan/wiki/01.F-Hello-Textures)
     - [G - Hello Transformations](https://github.com/PAMinerva/LearnVulkan/wiki/01.G-Hello-Transformations)
     - [H - Hello Lighting](https://github.com/PAMinerva/LearnVulkan/wiki/01.H-Hello-Lighting)
-    - [K - Hello Push and Spec Constants](https://github.com/PAMinerva/LearnVulkan/wiki/01.K-Hello-Push-Spec-Constants)<br><br>
+    - [K - Hello Push and Spec Constants](https://github.com/PAMinerva/LearnVulkan/wiki/01.K-Hello-Push-and-Spec-Constants)<br><br>
   
 - 02 - Intermediate Topics
     - [A - Alpha Blending](https://github.com/PAMinerva/LearnVulkan/wiki/02.A-Alpha-Blending)
