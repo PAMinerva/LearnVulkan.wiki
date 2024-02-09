@@ -8,7 +8,7 @@ By using a coordinate system, we can bridge the gap between geometry and numeric
 
 ## 1.1 - 1D Coordinate system
 
-A 1D coordinate system is a simplified version of a coordinate system that operates along a single dimension, typically represented by a straight line or a curve. In a 1D coordinate system, we typically define an origin point as a reference point on the line. This origin point serves as the starting point from which positions are measured. We also must establish a unit of measurement, that determines the scale or increment used to quantify distances or positions along the line, and a potitive direction, that indicates the direction in which the values increase from the origin. In this type of coordinate system, we can determine a position $\mathbf{P}$ on a line (or a curve) with a single number (coordinate) $x$.
+A 1D coordinate system is a simplified version of a coordinate system that operates along a single dimension, typically represented by a straight line or a curve. In a 1D coordinate system, we typically define an origin point as a reference point on the line. This origin point serves as the starting point from which positions are measured. We also must establish a unit of measurement, that determines the scale or increment used to quantify distances or positions along the line, and a positive direction, that indicates the direction in which the values increase from the origin. In this type of coordinate system, we can determine a position $\mathbf{P}$ on a line (or a curve) with a single number (coordinate) $x$.
 
 <br>
 
