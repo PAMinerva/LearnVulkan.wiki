@@ -73,7 +73,7 @@ In three dimensions, we extend the polar coordinate system with an additional y-
 
 <br>
 
-Spherical coordinates use a similar approach by adding another angle $\varphi$ in place of the y-coordinate, resulting in a triple $(r, \varphi, \theta)$. This allows us to identify any point on a sphere. The following illustration shows how to convert between spherical and Cartesian coordinates. Note that the angle θ is measured from the upward direction. Observe that the angle $\theta$ is measured from the upward direction.
+Spherical coordinates use a similar approach by adding another angle $\varphi$ in place of the y-coordinate, resulting in a triple $(r, \varphi, \theta)$. This allows us to identify any point on a sphere. The following illustration shows how to convert between spherical and Cartesian coordinates. Observe that the angle $\theta$ is measured from the upward direction.
 
 <br>
 
