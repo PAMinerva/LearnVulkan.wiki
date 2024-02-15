@@ -176,7 +176,7 @@ $k\mathbf{v}=k(x,y,z)=(kx,ky,kz)$
 
 <br>
 
-Geometrically, this is equivalent to scaling a vector, which is why real numbers are often called scalars.. If $k$ is a negative, the resulting vector will aim in the opposite direction as well. In particular, if $k=−1$ we get the inverse $-\mathbf{v}$ of a vector $\mathbf{v}$, which aims in the opposite direction without changing its length.
+Geometrically, this is equivalent to scaling a vector, which is why real numbers are often called scalars. If $k$ is negative, the resulting vector will aim in the opposite direction as well. In particular, if $k=−1$ we get the inverse $-\mathbf{v}$ of a vector $\mathbf{v}$, which aims in the opposite direction without changing its length.
 
 <br>
 
