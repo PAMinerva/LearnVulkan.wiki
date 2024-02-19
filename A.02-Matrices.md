@@ -145,7 +145,7 @@ $\mathbf{a}\cdot\mathbf{b}=\left\lbrack\matrix{a_x&a_y&a_z}\right\rbrack\left\lb
 
 That is, we can consider the operands of a dot product as row and column vectors, rather than just ordinary vectors.
 
-What we have discussed so far in this section applies in general. That is, if we have a $1\times n$ column vector $\mathbf{u}$ and an $n\times p$ matrix $\mathbf{A}$, then the product $\mathbf{Au}$ is a linear combination of the columns of $\mathbf{A}$, with scalar coefficients given by the elements of $\mathbf{u}$.
+What we have discussed so far in this section applies in general. That is, if we have a $n\times 1$ column vector $\mathbf{u}$ and an $m\times n$ matrix $\mathbf{A}$, then the product $\mathbf{Au}$ is a linear combination of the columns of $\mathbf{A}$, with scalar coefficients given by the elements of $\mathbf{u}$.
 
 <br>
 
