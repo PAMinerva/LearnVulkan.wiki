@@ -123,9 +123,9 @@ The result is a column vector with three elements (just like $\mathbf{u}$) where
 
 <br>
 
-$\mathbf{Au}=\left\lbrack\matrix{\mathbf{A}_ {0\ast}\cdot\mathbf{u}\cr\mathbf{A}_ {1\ast}\cdot\mathbf{u}\cr\mathbf{A}_ {2\ast}\cdot\mathbf{u}}\right\rbrack=$ 
+$\mathbf{Au}=\left\lbrack\matrix{\mathbf{A}_ {0\ast}\cdot\mathbf{u}\cr\mathbf{A}_ {1\ast}\cdot\mathbf{u}\cr\mathbf{A}_ {2\ast}\cdot\mathbf{u}}\right\rbrack=
 
-$\left\lbrack\matrix{xA_{00}+yA_{01}+zA_{02}\cr xA_{10}+yA_{11}+zA_{12}\cr xA_{20}+yA_{21}+zA_{22}}\right\rbrack=$
+\left\lbrack\matrix{xA_{00}+yA_{01}+zA_{02}\cr xA_{10}+yA_{11}+zA_{12}\cr xA_{20}+yA_{21}+zA_{22}}\right\rbrack=$
 
 $\left\lbrack\matrix{xA_{00}\cr xA_{10}\cr xA_{20}}\right\rbrack+\left\lbrack\matrix{yA_{01}\cr yA_{11}\cr yA_{21}}\right\rbrack+\left\lbrack\matrix{zA_{02}\cr zA_{12}\cr zA_{22}}\right\rbrack=$
 
