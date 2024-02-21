@@ -162,7 +162,7 @@ The scaling is uniform if the scaling factors are equal $(s_x=s_y=s_z)$, otherwi
 
 <br>
 
-We know that a linear transformation can be associated with a matrix whose rows are the transformed standard basis vectors. In 3D Cartesian coordinate systems, we have that
+We know that a linear transformation can be associated with a matrix whose columns are the transformed standard basis vectors. In 3D Cartesian coordinate systems, we have that
 
 <br>
 
