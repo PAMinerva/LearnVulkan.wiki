@@ -61,7 +61,7 @@ $\mathbf{W}=\mathbf{TRS}=\left\lbrack\matrix{f_x&g_x&h_x&t_x\cr f_y&g_y&h_y&t_y\
 
 <br>
 
-where the first three columns of $\mathbf{W}$ are the scaled and rotated basis vectors of the local space with respect to the world space, while the column row is the translation of the origin of the local space (again, with respect to the world space).
+where the first three columns of $\mathbf{W}$ are the scaled and rotated basis vectors of the local space with respect to the world space, while the last column is the translation of the origin of the local space (again, with respect to the world space).
 
 <br>
 
