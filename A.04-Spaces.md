@@ -67,7 +67,7 @@ where the first three columns of $\mathbf{W}$ are the scaled and rotated basis v
 
 ***Example:***
 
-Given a cube in local space, suppose you want to double its size, rotate it by $-45°$ counterclockwise (that is, $45°$ clockwise) about the z-axis, and move it at $(10,5,0)$ in the world space. Then, we have to transform all the vertices of the square with the following world matrix.
+Given a cube in local space, suppose you want to double its size, rotate it by $-45°$ counterclockwise (that is, $45°$ clockwise) about the z-axis, and move it at $(10,5,0)$ in the world space. Then, we have to transform all the vertices of the cube with the following world matrix.
 
 <br>
 
