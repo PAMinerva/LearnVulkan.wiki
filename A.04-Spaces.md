@@ -662,7 +662,7 @@ Far: $\quad\quad w = z$
 
 <br>
 
-The following illustration shows a 2D representation of the frustum in the homogeneous zw-plane.
+The following illustration shows a 2D representation of the frustum in the homogeneous xw-plane.
 
 <br>
 
@@ -854,7 +854,7 @@ to the following framebuffer ranges
 
 $0\le x\le w$
 
-$0\le y\le y$
+$0\le y\le h$
 
 $z_{min}\le z\le z_{max}$
 
@@ -880,7 +880,7 @@ Now, we can derive our framebuffer coordinates $(x_f, y_f, z_f)$ with respect to
 
 $$ x_f=\frac{w}{2}x_{ndc}+\frac{w}{2}+s_x $$
 
-$$ y_f=-\frac{h}{2}y_{ndc}+\frac{h}{2}+s_y $$
+$$ y_f=\frac{h}{2}y_{ndc}+\frac{h}{2}+s_y $$
 
 $$ z_f=\left(z_{max}-z_{min}\right)z_{ndc}+z_{min} $$
 
